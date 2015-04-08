@@ -6,6 +6,7 @@ For example, Wolfram Alpha can now give facebook users a detailed report on thei
 Think of a creative and innovative way to integrate the information you can get from social media into your own NEW application. There is no specific requirement on what type of application you should make; however it has to incorporate both Facebook and Instagram components as listed below.
 Facebook: To start Facebook integration, you would need to first register as a developer at https://developers.facebook.com/. This will allow you to create a Facebook application and get access to Facebook user’s information using your application’s “App ID” and “App Secret”. Once users logs into your application using Facebook Authentication (OAuth) and agrees to the necessary permissions, your app will get access to the specific user’s information using the predefined Facebook Graph API Methods (See the links under ‘Useful Resources’ for more details). There are different node.js libraries that make facebook integration more accessible and straight-forward: in this assignment we are going to use the FBgraph library which can be found here: https://github.com/criso/fbgraph
 ￼￼￼￼￼￼￼￼￼￼￼
+
 Facebook Requirements:
 1. UseFacebookAuthenticationwithinyourapplicationsotheusercanloginto your web application using their facebook credentials. In other words, add a “Log-in with Facebook” button in your website that would perform Facebook Authentication.
 2. Once the user is logged in, access and display basic information about the user based on your application.
