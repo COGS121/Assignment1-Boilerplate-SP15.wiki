@@ -21,9 +21,9 @@ Submit here: TBA
 
 
 Technologies:
-● Facebook Graph-API to access user information
-● node.js - http://nodejs.org/
-● Site will be hosted on http://heroku.com/
+* Facebook Graph-API to access user information
+* node.js - http://nodejs.org/
+* Site will be hosted on http://heroku.com/
 Useful Resources:
 Facebook Graph API
 https://developers.facebook.com/docs/graph-api/
