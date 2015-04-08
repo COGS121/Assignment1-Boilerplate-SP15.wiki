@@ -17,15 +17,19 @@ Instagram: The boilerplate code is already provided for you.
 
 Submission Guidelines:
 Follow the submission link and choose the assignment number that you are submitting (this is Assignment 1). Enter your PID. If you are working in a team of two, also enter your partner's PID in the spaces provided. Include a link to your heroku application, a link to your github repository, and a link to your standalone application, as well as the facebook-integrated application in the appropriate places in the form.
-Submit here:
+Submit here: TBA
+
+
 Technologies:
 ● Facebook Graph-API to access user information
-● The Twitter REST API
 ● node.js - http://nodejs.org/
 ● Site will be hosted on http://heroku.com/
 Useful Resources:
 Facebook Graph API
-https://developers.facebook.com/docs/graph-api/ https://developers.facebook.com/docs/facebook-login/login-flow-for-web/ https://developers.facebook.com/docs/javascript/quickstart https://developers.facebook.com/docs/graph-api/reference/user/ https://developers.facebook.com/docs/javascript/reference
+https://developers.facebook.com/docs/graph-api/
+https://developers.facebook.com/docs/facebook-login/login-flow-for-web/ https://developers.facebook.com/docs/javascript/quickstart
+https://developers.facebook.com/docs/graph-api/reference/user/ https://developers.facebook.com/docs/javascript/reference
+
 Here is a list of the basic information that is defaulted to be public on facebook:
 https://developers.facebook.com/docs/facebook-login/permissions#reference-basic- info
 For other information, you would need to ask the user’s permission before being able to access it: https://developers.facebook.com/docs/facebook- login/permissions#adding
