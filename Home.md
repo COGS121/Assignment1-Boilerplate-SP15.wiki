@@ -19,11 +19,11 @@ Submission Guidelines:
 Follow the submission link and choose the assignment number that you are submitting (this is Assignment 1). Enter your PID. If you are working in a team of two, also enter your partner's PID in the spaces provided. Include a link to your heroku application, a link to your github repository, and a link to your standalone application, as well as the facebook-integrated application in the appropriate places in the form.
 Submit here: TBA
 
-
 Technologies:
 * Facebook Graph-API to access user information
 * node.js - http://nodejs.org/
 * Site will be hosted on http://heroku.com/
+
 Useful Resources:
 Facebook Graph API
 https://developers.facebook.com/docs/graph-api/
