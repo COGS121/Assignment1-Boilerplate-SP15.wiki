@@ -10,11 +10,11 @@ Think of a creative and innovative way to integrate the information you can get 
 
 **Facebook Requirements:**
 
-1. UseFacebookAuthenticationwithinyourapplicationsotheusercanloginto your web application using their facebook credentials. In other words, add a “Log-in with Facebook” button in your website that would perform Facebook Authentication.
+1. Use Facebook Authentication within your application so the user can log into your web application using their Facebook credentials. In other words, add a “Log-in with Facebook” button in your website that would perform Facebook Authentication.
 2. Once the user is logged in, access and display basic information about the user based on your application.
 3. Retrieve the user’s posts,likes and use this data to create useful feedback for the users about their habits in the social media.
 Your application should also be available directly on Facebook, this means that it can be viewed and interacted with from within Facebook. An example of such an application is “postplanner” and can be found here: https://apps.facebook.com/postplanner/
-4. AdaptyourapplicationforusagewithinFacebookforexamplebyprovidinga different styling and look-and-feel. Consider using Cascading Style Sheets (CSS) to do that. Note that both versions should be available and reachable separately.
+4. Adapt your application for usage within Facebook for example by providing a different styling and look-and-feel. Consider using Cascading Style Sheets (CSS) to do that. Note that both versions should be available and reachable separately.
 
 **Instagram:** The boilerplate code is already provided for you.
 
