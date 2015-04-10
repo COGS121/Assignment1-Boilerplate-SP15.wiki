@@ -16,7 +16,7 @@ Think of a creative and innovative way to integrate the information you can get 
 Your application should also be available directly on Facebook, this means that it can be viewed and interacted with from within Facebook. An example of such an application is “postplanner” and can be found here: https://apps.facebook.com/postplanner/
 4. Adapt your application for usage within Facebook for example by providing a different styling and look-and-feel. Consider using Cascading Style Sheets (CSS) to do that. Note that both versions should be available and reachable separately.
 
-**Instagram:** The boilerplate code is already provided for you.
+**Instagram:** The boilerplate code is already provided for you. You are expected to build something (anything you want!) on top of it. Please DO NOT turn it in as it is!
 
 **Submission Guidelines:**
 Follow the submission link and choose the assignment number that you are submitting (this is Assignment 1). Enter your PID. If you are working in a team of two, also enter your partner's PID in the spaces provided. Include a link to your heroku application, a link to your github repository, and a link to your standalone application, as well as the facebook-integrated application in the appropriate places in the form.
