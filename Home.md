@@ -5,6 +5,10 @@ For example, Wolfram Alpha can now give facebook users a detailed report on thei
 ## The Assignment
 Think of a creative and innovative way to integrate the information you can get from social media into your own NEW application. There is no specific requirement on what type of application you should make; however it has to incorporate both Facebook and Instagram components as listed below.
 
+**Instagram:** The boilerplate code is already provided for you. You are expected to build on top of it. Please DO NOT turn it in as it is!
+After you login, you should display a list of pictures from the authenticated user's feed with the Captions of each (underneath the photo, or on hover)
+Bonus: Have a button to like/unlike the pictures you pull up
+
 **Facebook:** To start Facebook integration, you would need to first register as a developer at https://developers.facebook.com/. This will allow you to create a Facebook application and get access to Facebook user’s information using your application’s “App ID” and “App Secret”. Once users logs into your application using Facebook Authentication (OAuth) and agrees to the necessary permissions, your app will get access to the specific user’s information using the predefined Facebook Graph API Methods (See the links under ‘Useful Resources’ for more details). There are different Node.js libraries that make Facebook integration more accessible and straight-forward: in this assignment we are going to use the FBgraph library which can be found here: https://github.com/criso/fbgraph
 ￼￼￼￼￼￼￼￼￼￼￼
 
@@ -15,10 +19,6 @@ Think of a creative and innovative way to integrate the information you can get 
 3. Retrieve the user’s posts,likes and use this data to create useful feedback for the users about their habits in the social media.
 Your application should also be available directly on Facebook, this means that it can be viewed and interacted with from within Facebook. An example of such an application is “postplanner” and can be found here: https://apps.facebook.com/postplanner/
 4. Adapt your application for usage within Facebook for example by providing a different styling and look-and-feel. Consider using Cascading Style Sheets (CSS) to do that. Note that both versions should be available and reachable separately.
-
-**Instagram:** The boilerplate code is already provided for you. You are expected to build on top of it. Please DO NOT turn it in as it is!
-After you login, you should display a list of pictures from the authenticated user's feed with the Captions of each (underneath the photo, or on hover)
-Bonus: Have a button to like/unlike the pictures you pull up
 
 
 **Submission Guidelines:**
