@@ -19,7 +19,7 @@ Bonus: Have a button to like/unlike the pictures you pull up
 3. Retrieve the user’s posts,likes and use this data to create useful feedback for the users about their habits in the social media.
 
 **Submission Guidelines:**
-Follow the submission link and choose the assignment number that you are submitting (this is Assignment 1). Enter your PID. If you are working in a team of two, also enter your partner's PID in the spaces provided. Include a link to your heroku application, a link to your github repository, and a link to your standalone application, as well as the facebook-integrated application in the appropriate places in the form.
+Follow the submission link and choose the assignment number that you are submitting (this is Assignment 1). Enter your PID. If you are working in a team of two, also enter your partner's PID in the spaces provided. Include a link to your heroku application, and a link to your github repository.  Your github repository should have working code on the Master branch, there is a high probability of us running the code locally, after a direct clone of your master branch.
 Submit here: TBA
 
 **Technologies:**
