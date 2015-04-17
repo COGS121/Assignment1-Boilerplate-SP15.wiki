@@ -20,7 +20,10 @@ Bonus: Have a button to like/unlike the pictures you pull up
 
 **Submission Guidelines:**
 Follow the submission link and choose the assignment number that you are submitting (this is Assignment 1). Enter your PID. If you are working in a team of two, also enter your partner's PID in the spaces provided. Include a link to your heroku application, and a link to your github repository.  Your github repository should have working code on the Master branch, there is a high probability of us running the code locally, after a direct clone of your master branch.
-Submit here: TBA
+
+Submit here: 
+http://goo.gl/forms/eSFWKoIVvW
+
 
 **Technologies:**
 * Facebook Graph-API to access user information
